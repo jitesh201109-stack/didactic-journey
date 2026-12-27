@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f3f4f2">
+<title>SketchLeaf</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="home">
+  <header><h1>SketchLeaf</h1><button id="install" hidden>Install</button></header>
+  <div id="books"></div>
+</section>
+<section id="editor" hidden>
+  <header>
+    <button id="back" aria-label="Wapas">‹</button>
+    <input id="title" aria-label="Notebook ka naam">
+    <button id="undo" aria-label="Undo">↶</button>
+    <button id="redo" aria-label="Redo">↷</button>
+    <button id="imp" aria-label="Photo jodein">🖼</button>
+    <button id="png" aria-label="Image save">⤓</button>
+  </header>
+  <canvas id="c"></canvas>
+  <div id="pages">
+    <button id="prev" aria-label="Pichhla page">‹</button><span id="pno"></span>
+    <button id="next" aria-label="Agla page">›</button>
+    <button id="add">＋ Page</button>
+    <select id="paper" aria-label="Kagaz"><option value="plain">Saada</option><option value="lines">Lines</option><option value="grid">Grid</option><option value="dots">Dots</option></select>
+  </div>
+  <nav id="tools"></nav>
+  <div id="opts">
+    <div id="colors"></div>
+    <input id="color" type="color" value="#20242c" aria-label="Rang">
+    <input id="size" type="range" min="1" max="40" value="4" aria-label="Motai">
+  </div>
+</section>
+<input id="file" type="file" accept="image/*" hidden>
+<script src="app.js"></script>
+</body>
+</html>
